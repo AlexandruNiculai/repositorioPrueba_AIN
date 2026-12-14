@@ -1,0 +1,1 @@
+Hola, mi nombre es Alexandru Ionel Niculai, soy estudiante en el IES Jacarandá y estoy haciendo mi primera práctica de Git.
